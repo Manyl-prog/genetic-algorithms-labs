@@ -1,0 +1,15 @@
+{
+  "dimension": 9,
+  "population_size": 100,
+  "evaluation_budget": 50000,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.1111111111111111,
+  "mutation_sigma": 3.2768,
+  "tournament_size": 3,
+  "elite_count": 1,
+  "runs": 20,
+  "base_seed": 5271904,
+  "lower_bound": -32.768,
+  "upper_bound": 32.768,
+  "comparison_mutation_probability": 0.2
+}
