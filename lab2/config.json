@@ -1,0 +1,13 @@
+{
+  "population_size": 80,
+  "evaluation_budget": 20000,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.027777777777777776,
+  "tournament_size": 3,
+  "elite_count": 1,
+  "runs": 20,
+  "base_seed": 5271904,
+  "penalty_low": 2.0,
+  "penalty_high": 12.0,
+  "data_path": "data/features.json"
+}
